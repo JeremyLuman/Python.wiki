@@ -2,7 +2,7 @@
 
 <h2>Hotkeys</h2>
 <h3>Player Actions</h3>
-<ul>i - open inventory</li>
+<ul><li>i - open inventory</li>
 <li>a - attack</li>
 <li>n - move north</li>
 <li>s - move south</li>
