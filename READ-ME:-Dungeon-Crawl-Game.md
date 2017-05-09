@@ -1,10 +1,11 @@
-#Dungeon Crawler Game
+<h1>Dungeon Crawler Game</h1>
 
-##Hotkeys
-**Player Actions
-*i - open inventory
-*a - attack
-*n - move north
-*s - move south
-*e - move east
-*w - move west
+<h2>Hotkeys</h2>
+<h3>Player Actions</h3>
+<ul>i - open inventory</li>
+<li>a - attack</li>
+<li>n - move north</li>
+<li>s - move south</li>
+<li>e - move east</li>
+<li>w - move west</li>
+</ul>
